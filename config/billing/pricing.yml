@@ -1,0 +1,22 @@
+storage:
+  billing_type: flat_per_unit
+  unit: gb_hour
+  rate: "0.02"
+
+compute:
+  billing_type: tiered
+  unit: hour
+  tiers:
+    - up_to: "100"
+      rate: "0.10"
+    - up_to: "1000"
+      rate: "0.08"
+    - up_to:
+      rate: "0.05"
+
+api:
+  billing_type: fixed_subscription_overage
+  unit: call
+  fixed_fee: "50.00"
+  included_quantity: "1000000"
+  overage_rate: "0.001"
