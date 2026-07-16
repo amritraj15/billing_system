@@ -2,6 +2,49 @@
 
 Ruby on Rails implementation of a config-driven billing engine for cloud-style resource usage.
 
+## Required Versions
+
+- Ruby `3.2.2`
+- Rails `6.1.7.10`
+- Bundler `2.x`
+
+## Install Ruby And Rails
+
+Using `rbenv` is recommended so this project can run on Ruby `3.2.2` without changing your system Ruby.
+
+macOS:
+
+```sh
+brew install rbenv ruby-build
+rbenv init
+rbenv install 3.2.2
+rbenv local 3.2.2
+ruby -v
+```
+
+Ubuntu/Debian:
+
+```sh
+sudo apt update
+sudo apt install -y git curl autoconf bison build-essential libssl-dev libyaml-dev libreadline-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm-dev
+git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+echo 'eval "$(rbenv init - bash)"' >> ~/.bashrc
+source ~/.bashrc
+rbenv install 3.2.2
+rbenv local 3.2.2
+ruby -v
+```
+
+Install Bundler and Rails:
+
+```sh
+gem install bundler
+gem install rails -v 6.1.7.10
+rails -v
+```
+
 ## Run
 
 ```sh
